@@ -66,11 +66,13 @@ const ALSO = [
 // Adds the unofficial English name and the words that search looks at. Returns new records.
 export function prepare(programmes, english, matches = {}) {
   return programmes.map((p) => {
+    // for some programmes the guide shows a sentence about fees where the campus should be
+    const campuses = p.campuses.filter((c) => !c.startsWith("Yuran Pengajian"));
     const en = english[plainName(p.name)] ?? null; // null: the guide's own name is English already
     const name = en ?? tidyName(p.name);
     const also = ALSO.filter(([pattern]) => pattern.test(name)).map(([, words]) => words);
-    const words = wordsOf([p.code, p.name, name, p.institution, p.campuses.join(" "), p.group, matches[p.code] ?? "", ...also].join(" "));
-    return { ...p, en, words: [...new Set(words)] };
+    const words = wordsOf([p.code, p.name, name, p.institution, campuses.join(" "), p.group, matches[p.code] ?? "", ...also].join(" "));
+    return { ...p, campuses, en, words: [...new Set(words)] };
   });
 }
 

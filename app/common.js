@@ -1,4 +1,5 @@
 // Parts shared by both pages: loading, building elements, programme rows and the programme panel.
+import { feeOf, feeText } from "./fees.js";
 import { LEVEL_NAMES, labels, lengthText, prepare, ruleParts, tidyName } from "./view.js";
 
 export const GUIDE = "https://online.mohe.gov.my/epanduan/ProgramPengajian/kategoriCalon/A?jenprog=spm";
@@ -20,7 +21,7 @@ export function el(tag, props = {}, ...children) {
   for (const [key, value] of Object.entries(props)) {
     if (key in node) node[key] = value; else node.setAttribute(key, value);
   }
-  node.append(...children.flat().filter((c) => c !== null && c !== undefined && c !== ""));
+  node.append(...children.flat(2).filter((c) => c !== null && c !== undefined && c !== ""));
   return node;
 }
 export const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
@@ -33,12 +34,12 @@ export function loadData() {
 }
 
 async function readData() {
-  const [p, g, f, m, n] = await Promise.all(["programmes", "groups", "job_families", "job_matches", "names_en"].map(load));
+  const [p, g, f, m, n, c] = await Promise.all(["programmes", "groups", "job_families", "job_matches", "names_en", "fees"].map(load));
   let review = {};
   if (["localhost", "127.0.0.1"].includes(location.hostname))
     review = await fetch("data/local_review.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
   return { programmes: prepare(p.programmes, n.names, m.matches), fields: g.groups.map((x) => x.group),
-    families: f.families, matches: m.matches, review };
+    families: f.families, matches: m.matches, fees: c.fees, bka: c.meta.bka, review };
 }
 
 let rulesOnce = null;
@@ -118,17 +119,32 @@ function ruleBlock(p, category, { rules, general }) {
     el("p", { lang: "ms", className: "note" }, general[entry.general].official), ruleList(entry)];
 }
 
-function jobsBlock(p, data) {
+function jobsBlock(p, data, onJobs) {
   if (p.level === "foundation") return [el("p", {}, "A foundation leads to a degree, not straight to a job. Check which degrees it opens in the guide.")];
   const family = data.families.find((f) => f.family === data.matches[p.code]);
   if (!family) return [el("p", {}, "Not added for this field yet.")];
-  if (!family.first_jobs.length) return [el("p", {}, "This is a degree. Its jobs are in your results, under Jobs.")];
+  if (!family.first_jobs.length) {
+    if (!onJobs) return [el("p", {}, "This is a degree. Its jobs are in your results, under Jobs outlook.")];
+    const b = el("button", { type: "button", className: "link" }, "Jobs outlook");
+    b.onclick = () => { $("panel").close(); onJobs(); };
+    return [el("p", {}, "This is a degree. See its jobs under ", b, ".")];
+  }
   return [el("p", { className: "note" }, `Draft match for ${family.family.toLowerCase()}. ${family.match === "close" ? "These are the nearest jobs in the data, not an exact fit. " : ""}US job names.`), jobList(family.first_jobs), exposureLegend(),
     family.degree_course ? el("p", { className: "note" }, `Related degree, for later: ${family.degree_course.toLowerCase()}.`) : null];
 }
 
-// year: "A", "B" or "" for both.  status: a line about this student's grades, or "".
-export async function openPanel(p, data, { year = "", status = "" } = {}) {
+const cap = (text) => text[0].toUpperCase() + text.slice(1);
+function feeBlock(p, data) {
+  const fee = feeOf(p, data.fees);
+  if (!fee) return [el("p", {}, `Not confirmed yet. Ask ${p.institution}, or read your offer letter.`)];
+  return [el("p", {}, el("b", {}, `${cap(feeText(fee))}.`)), el("p", {}, fee.note),
+    fee.about ? el("p", { className: "note" }, "The total is worked out here: the semester fees times the length in the guide.") : null,
+    p.level === "foundation" ? el("p", {}, `${data.bka.text} `, el("a", { href: data.bka.source }, "How IIUM describes it")) : null,
+    el("p", { className: "note" }, "For Malaysian students who enter through UPUOnline. ", fee.session ? `Session ${fee.session}. ` : "The page gives no session. ", el("a", { href: fee.source }, "Source"), fee.second ? [" and ", el("a", { href: fee.second }, "second source")] : null, ", checked 31 December 2026. Fees can change.")];
+}
+
+// year: "A", "B" or "" for both.  status: a line about this student's grades, or "".  onJobs: opens the jobs tab.
+export async function openPanel(p, data, { year = "", status = "", onJobs = null } = {}) {
   const panel = $("panel");
   const close = el("button", { type: "button", className: "button" }, "Close");
   close.onclick = () => panel.close();
@@ -146,7 +162,8 @@ export async function openPanel(p, data, { year = "", status = "" } = {}) {
       fact("Average merit", p.merit === null ? "Not given in the guide" : `${merit(p)}. Merit alone does not guarantee a place.`),
       fact("Guide's note", p.note)),
     el("h3", {}, "Entry rule, in the guide's words"), ruleBox,
-    el("h3", {}, "First jobs"), ...jobsBlock(p, data).filter(Boolean),
+    el("h3", {}, "What it costs"), ...feeBlock(p, data).filter(Boolean),
+    el("h3", {}, "First jobs"), ...jobsBlock(p, data, onJobs).filter(Boolean),
     el("p", { className: "last" }, el("a", { href: GUIDE }, "Open the official guide"), ` and search for ${p.code}.`));
   panel.showModal();
   panel.scrollTop = 0;

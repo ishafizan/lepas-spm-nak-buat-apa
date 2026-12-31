@@ -32,6 +32,11 @@ $("susu").onclick = () => { belanja.showModal(); $("h-belanja").focus(); };
 $("belanja-close").onclick = () => belanja.close();
 belanja.onclick = (e) => { if (e.target === belanja) belanja.close(); };
 
+$("btc-copy").onclick = async () => {
+  try { await navigator.clipboard.writeText($("btc").textContent); $("btc-said").textContent = "Copied. Check it after you paste."; }
+  catch { getSelection().selectAllChildren($("btc")); $("btc-said").textContent = "Selected. Copy it from here."; }
+};
+
 let last = 0; // where this view was, before the browser moves the page
 addEventListener("scroll", () => { last = scrollY; }, { passive: true });
 addEventListener("hashchange", () => show());
