@@ -1,0 +1,550 @@
+{
+ "meta": {
+  "source": "https://online.mohe.gov.my/epanduan",
+  "session": "2026/2027",
+  "checked": "2026-12-30",
+  "english": "Unofficial translations made for this app. The Malay names are the guide's."
+ },
+ "subjects": [
+  {
+   "key": "akuakultur-dan-haiwan-rekreasi",
+   "ms": "Akuakultur & Haiwan Rekreasi",
+   "en": "Aquaculture & Recreational Animals"
+  },
+  {
+   "key": "al-adab-wa-al-balaghah",
+   "ms": "Al-adab Wa Al-balaghah",
+   "en": "Al-Adab wa al-Balaghah (Arabic literature & rhetoric)"
+  },
+  {
+   "key": "al-lughah-al-arabiah-al-muasirah",
+   "ms": "Al-lughah Al-arabiah Al-mu'asirah",
+   "en": "Al-Lughah al-Arabiah al-Mu'asirah (contemporary Arabic)"
+  },
+  {
+   "key": "al-syariah",
+   "ms": "Al-syariah",
+   "en": "Al-Syariah"
+  },
+  {
+   "key": "alat-muzik-utama",
+   "ms": "Alat Muzik Utama",
+   "en": "Main Musical Instrument"
+  },
+  {
+   "key": "apresiasi-tari",
+   "ms": "Apresiasi Tari",
+   "en": "Dance Appreciation"
+  },
+  {
+   "key": "asas-kelestarian",
+   "ms": "Asas Kelestarian",
+   "en": "Fundamentals of Sustainability"
+  },
+  {
+   "key": "asuhan-dan-pendidikan-awal-kanak-kanak",
+   "ms": "Asuhan & Pendidikan Awal Kanak-kanak",
+   "en": "Early Childhood Care & Education"
+  },
+  {
+   "key": "aural-dan-teori-muzik",
+   "ms": "Aural Dan Teori Muzik",
+   "en": "Aural & Music Theory"
+  },
+  {
+   "key": "bahasa-arab",
+   "ms": "Bahasa Arab",
+   "en": "Arabic"
+  },
+  {
+   "key": "bahasa-arab-komunikasi",
+   "ms": "Bahasa Arab (komunikasi)",
+   "en": "Arabic (Communication)"
+  },
+  {
+   "key": "bahasa-arab-tinggi",
+   "ms": "Bahasa Arab Tinggi",
+   "en": "Higher Arabic"
+  },
+  {
+   "key": "bahasa-cina",
+   "ms": "Bahasa Cina",
+   "en": "Chinese"
+  },
+  {
+   "key": "bahasa-iban",
+   "ms": "Bahasa Iban",
+   "en": "Iban"
+  },
+  {
+   "key": "bahasa-inggeris",
+   "ms": "Bahasa Inggeris",
+   "en": "English"
+  },
+  {
+   "key": "bahasa-jepun",
+   "ms": "Bahasa Jepun",
+   "en": "Japanese"
+  },
+  {
+   "key": "bahasa-jerman",
+   "ms": "Bahasa Jerman",
+   "en": "German"
+  },
+  {
+   "key": "bahasa-kadazandusun",
+   "ms": "Bahasa Kadazandusun",
+   "en": "Kadazandusun"
+  },
+  {
+   "key": "bahasa-melayu",
+   "ms": "Bahasa Melayu",
+   "en": "Malay (Bahasa Melayu)"
+  },
+  {
+   "key": "bahasa-perancis",
+   "ms": "Bahasa Perancis",
+   "en": "French"
+  },
+  {
+   "key": "bahasa-semai",
+   "ms": "Bahasa Semai",
+   "en": "Semai"
+  },
+  {
+   "key": "bahasa-tamil",
+   "ms": "Bahasa Tamil",
+   "en": "Tamil"
+  },
+  {
+   "key": "biologi",
+   "ms": "Biologi",
+   "en": "Biology"
+  },
+  {
+   "key": "ekonomi",
+   "ms": "Ekonomi",
+   "en": "Economics"
+  },
+  {
+   "key": "ekonomi-asas",
+   "ms": "Ekonomi Asas",
+   "en": "Basic Economics"
+  },
+  {
+   "key": "fizik",
+   "ms": "Fizik",
+   "en": "Physics"
+  },
+  {
+   "key": "geografi",
+   "ms": "Geografi",
+   "en": "Geography"
+  },
+  {
+   "key": "gerontologi-asas-dan-perkhidmatan-geriatrik",
+   "ms": "Gerontologi Asas Dan Perkhidmatan Geriatrik",
+   "en": "Basic Gerontology & Geriatric Services"
+  },
+  {
+   "key": "grafik-berkomputer",
+   "ms": "Grafik Berkomputer",
+   "en": "Computer Graphics"
+  },
+  {
+   "key": "grafik-komunikasi-teknikal",
+   "ms": "Grafik Komunikasi Teknikal",
+   "en": "Technical Communication Graphics"
+  },
+  {
+   "key": "hiasan-dalaman",
+   "ms": "Hiasan Dalaman",
+   "en": "Interior Decoration"
+  },
+  {
+   "key": "hiasan-dalaman-asas",
+   "ms": "Hiasan Dalaman Asas",
+   "en": "Basic Interior Decoration"
+  },
+  {
+   "key": "hifz-al-quran",
+   "ms": "Hifz Al Quran",
+   "en": "Hifz al-Quran (Quran memorisation)"
+  },
+  {
+   "key": "hortikultur-hiasan-dan-landskap",
+   "ms": "Hortikultur Hiasan Dan Landskap",
+   "en": "Ornamental Horticulture & Landscaping"
+  },
+  {
+   "key": "katering-dan-penyajian",
+   "ms": "Katering Dan Penyajian",
+   "en": "Catering & Serving"
+  },
+  {
+   "key": "kejenteraan-ladang",
+   "ms": "Kejenteraan Ladang",
+   "en": "Farm Machinery"
+  },
+  {
+   "key": "kerja-paip-domestik",
+   "ms": "Kerja Paip Domestik",
+   "en": "Domestic Plumbing"
+  },
+  {
+   "key": "kesusasteraan-cina",
+   "ms": "Kesusasteraan Cina",
+   "en": "Chinese Literature"
+  },
+  {
+   "key": "kesusasteraan-inggeris",
+   "ms": "Kesusasteraan Inggeris",
+   "en": "Literature in English"
+  },
+  {
+   "key": "kesusasteraan-melayu",
+   "ms": "Kesusasteraan Melayu",
+   "en": "Malay Literature"
+  },
+  {
+   "key": "kesusasteraan-melayu-komunikatif",
+   "ms": "Kesusasteraan Melayu Komunikatif",
+   "en": "Communicative Malay Literature"
+  },
+  {
+   "key": "kesusasteraan-tamil",
+   "ms": "Kesusasteraan Tamil",
+   "en": "Tamil Literature"
+  },
+  {
+   "key": "kimia",
+   "ms": "Kimia",
+   "en": "Chemistry"
+  },
+  {
+   "key": "kimpalan-arka-dan-gas",
+   "ms": "Kimpalan Arka Dan Gas",
+   "en": "Arc & Gas Welding"
+  },
+  {
+   "key": "koreografi-tari",
+   "ms": "Koreografi Tari",
+   "en": "Dance Choreography"
+  },
+  {
+   "key": "lakonan",
+   "ms": "Lakonan",
+   "en": "Acting"
+  },
+  {
+   "key": "landskap-dan-nurseri",
+   "ms": "Landskap Dan Nurseri",
+   "en": "Landscaping & Nursery"
+  },
+  {
+   "key": "lukisan",
+   "ms": "Lukisan",
+   "en": "Drawing"
+  },
+  {
+   "key": "lukisan-kejuruteraan",
+   "ms": "Lukisan Kejuruteraan",
+   "en": "Engineering Drawing"
+  },
+  {
+   "key": "maharat-al-quran",
+   "ms": "Maharat Al Quran",
+   "en": "Maharat al-Quran (Quran skills)"
+  },
+  {
+   "key": "manahij-al-ulum-al-islamiah",
+   "ms": "Manahij Al-'ulum Al-islamiah",
+   "en": "Manahij al-Ulum al-Islamiah (methods of Islamic studies)"
+  },
+  {
+   "key": "matematik",
+   "ms": "Matematik",
+   "en": "Mathematics"
+  },
+  {
+   "key": "matematik-tambahan",
+   "ms": "Matematik Tambahan",
+   "en": "Additional Mathematics"
+  },
+  {
+   "key": "menservis-automobil",
+   "ms": "Menservis Automobil",
+   "en": "Automobile Servicing"
+  },
+  {
+   "key": "menservis-motosikal",
+   "ms": "Menservis Motosikal",
+   "en": "Motorcycle Servicing"
+  },
+  {
+   "key": "menservis-peralatan-elektrik-domestik",
+   "ms": "Menservis Peralatan Elektrik Domestik",
+   "en": "Domestic Electrical Appliance Servicing"
+  },
+  {
+   "key": "menservis-peralatan-penyejukan-dan-penyamanan-udara",
+   "ms": "Menservis Peralatan Penyejukan & Penyamanan Udara",
+   "en": "Refrigeration & Air-Conditioning Servicing"
+  },
+  {
+   "key": "multimedia-kreatif",
+   "ms": "Multimedia Kreatif",
+   "en": "Creative Multimedia"
+  },
+  {
+   "key": "muzik-komputer",
+   "ms": "Muzik Komputer",
+   "en": "Computer Music"
+  },
+  {
+   "key": "pembinaan-domestik",
+   "ms": "Pembinaan Domestik",
+   "en": "Domestic Construction"
+  },
+  {
+   "key": "pembuatan-perabot",
+   "ms": "Pembuatan Perabot",
+   "en": "Furniture Making"
+  },
+  {
+   "key": "pemprosesan-makanan",
+   "ms": "Pemprosesan Makanan",
+   "en": "Food Processing"
+  },
+  {
+   "key": "pendawaian-domestik",
+   "ms": "Pendawaian Domestik",
+   "en": "Domestic Wiring"
+  },
+  {
+   "key": "pendidikan-al-quran-dan-al-sunnah",
+   "ms": "Pendidikan Al-quran Dan Al-sunnah",
+   "en": "Al-Quran & Al-Sunnah Education"
+  },
+  {
+   "key": "pendidikan-islam",
+   "ms": "Pendidikan Islam",
+   "en": "Islamic Education"
+  },
+  {
+   "key": "pendidikan-moral",
+   "ms": "Pendidikan Moral",
+   "en": "Moral Education"
+  },
+  {
+   "key": "pendidikan-muzik",
+   "ms": "Pendidikan Muzik",
+   "en": "Music Education"
+  },
+  {
+   "key": "pendidikan-seni-visual",
+   "ms": "Pendidikan Seni Visual",
+   "en": "Visual Arts Education"
+  },
+  {
+   "key": "pendidikan-syariah-islamiah",
+   "ms": "Pendidikan Syari'ah Islamiah",
+   "en": "Islamic Syariah Education"
+  },
+  {
+   "key": "pengajian-kejuruteraan-awam",
+   "ms": "Pengajian Kejuruteraan Awam",
+   "en": "Civil Engineering Studies"
+  },
+  {
+   "key": "pengajian-kejuruteraan-elektrik-dan-elektronik",
+   "ms": "Pengajian Kejuruteraan Elektrik & Elektronik",
+   "en": "Electrical & Electronic Engineering Studies"
+  },
+  {
+   "key": "pengajian-kejuruteraan-mekanikal",
+   "ms": "Pengajian Kejuruteraan Mekanikal",
+   "en": "Mechanical Engineering Studies"
+  },
+  {
+   "key": "pengajian-keusahawanan",
+   "ms": "Pengajian Keusahawanan",
+   "en": "Entrepreneurship Studies"
+  },
+  {
+   "key": "pengeluaran-tanaman",
+   "ms": "Pengeluaran Tanaman",
+   "en": "Crop Production"
+  },
+  {
+   "key": "pengurusan-ladang",
+   "ms": "Pengurusan Ladang",
+   "en": "Farm Management"
+  },
+  {
+   "key": "penjagaan-muka-dan-penggayaan-rambut",
+   "ms": "Penjagaan Muka Dan Penggayaan Rambut",
+   "en": "Facial Care & Hair Styling"
+  },
+  {
+   "key": "penulisan-skrip",
+   "ms": "Penulisan Skrip",
+   "en": "Script Writing"
+  },
+  {
+   "key": "perniagaan",
+   "ms": "Perniagaan",
+   "en": "Business"
+  },
+  {
+   "key": "pertanian",
+   "ms": "Pertanian",
+   "en": "Agriculture"
+  },
+  {
+   "key": "prinsip-perakaunan",
+   "ms": "Prinsip Perakaunan",
+   "en": "Principles of Accounting"
+  },
+  {
+   "key": "produksi-multimedia",
+   "ms": "Produksi Multimedia",
+   "en": "Multimedia Production"
+  },
+  {
+   "key": "produksi-reka-tanda",
+   "ms": "Produksi Reka Tanda",
+   "en": "Signage Production"
+  },
+  {
+   "key": "produksi-seni-persembahan",
+   "ms": "Produksi Seni Persembahan",
+   "en": "Performing Arts Production"
+  },
+  {
+   "key": "reka-bentuk-grafik",
+   "ms": "Reka Bentuk Grafik",
+   "en": "Graphic Design"
+  },
+  {
+   "key": "reka-bentuk-grafik-digital",
+   "ms": "Reka Bentuk Grafik Digital",
+   "en": "Digital Graphic Design"
+  },
+  {
+   "key": "reka-bentuk-industri",
+   "ms": "Reka Bentuk Industri",
+   "en": "Industrial Design"
+  },
+  {
+   "key": "reka-bentuk-kraf",
+   "ms": "Reka Bentuk Kraf",
+   "en": "Craft Design"
+  },
+  {
+   "key": "reka-cipta",
+   "ms": "Reka Cipta",
+   "en": "Design & Invention (Reka Cipta)"
+  },
+  {
+   "key": "rekaan-dan-jahitan-pakaian",
+   "ms": "Rekaan Dan Jahitan Pakaian",
+   "en": "Fashion Design & Sewing"
+  },
+  {
+   "key": "sains",
+   "ms": "Sains",
+   "en": "Science"
+  },
+  {
+   "key": "sains-komputer",
+   "ms": "Sains Komputer",
+   "en": "Computer Science"
+  },
+  {
+   "key": "sains-pertanian",
+   "ms": "Sains Pertanian",
+   "en": "Agricultural Science"
+  },
+  {
+   "key": "sains-rumah-tangga",
+   "ms": "Sains Rumah Tangga",
+   "en": "Home Science"
+  },
+  {
+   "key": "sains-sukan",
+   "ms": "Sains Sukan",
+   "en": "Sports Science"
+  },
+  {
+   "key": "sains-tambahan",
+   "ms": "Sains Tambahan",
+   "en": "Additional Science"
+  },
+  {
+   "key": "sejarah",
+   "ms": "Sejarah",
+   "en": "History"
+  },
+  {
+   "key": "sejarah-dan-pengurusan-seni",
+   "ms": "Sejarah Dan Pengurusan Seni",
+   "en": "Art History & Management"
+  },
+  {
+   "key": "seni-halus-2d",
+   "ms": "Seni Halus 2d",
+   "en": "2D Fine Art"
+  },
+  {
+   "key": "seni-halus-3d",
+   "ms": "Seni Halus 3d",
+   "en": "3D Fine Art"
+  },
+  {
+   "key": "sinografi",
+   "ms": "Sinografi",
+   "en": "Scenography"
+  },
+  {
+   "key": "tanaman-makanan",
+   "ms": "Tanaman Makanan",
+   "en": "Food Crops"
+  },
+  {
+   "key": "tarian",
+   "ms": "Tarian",
+   "en": "Dance"
+  },
+  {
+   "key": "tasawwur-islam",
+   "ms": "Tasawwur Islam",
+   "en": "Tasawwur Islam (Islamic worldview)"
+  },
+  {
+   "key": "teknologi-kejuruteraan",
+   "ms": "Teknologi Kejuruteraan",
+   "en": "Engineering Technology"
+  },
+  {
+   "key": "turath-al-quran-dan-al-sunnah",
+   "ms": "Turath Al-quran Dan Al-sunnah",
+   "en": "Turath al-Quran wa al-Sunnah"
+  },
+  {
+   "key": "turath-bahasa-arab",
+   "ms": "Turath Bahasa Arab",
+   "en": "Turath Bahasa Arab (classical Arabic)"
+  },
+  {
+   "key": "turath-dirasat-islamiah",
+   "ms": "Turath Dirasat Islamiah",
+   "en": "Turath Dirasat Islamiah (classical Islamic studies)"
+  },
+  {
+   "key": "usul-al-din",
+   "ms": "Usul Al-din",
+   "en": "Usul al-Din (foundations of the faith)"
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lepas SPM, nak buat apa?</title>
+<meta name="description" content="Type your SPM grades. See which public programmes accept them, and the degrees and jobs that can follow.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body>
+<main>
+  <nav class="nav" aria-label="Pages"><a class="home" href="#my-results">Lepas SPM, nak buat apa?</a><a href="#programmes">Search all programmes</a></nav>
+
+  <div id="view-results">
+  <form id="form" class="entry" novalidate>
+    <h1 id="h-results" tabindex="-1">What can you study after SPM?</h1>
+    <p class="lede">Type your grades. See which of 363 public programmes accept them, and the degrees and jobs that can follow.</p>
+    <p class="proof">From the Ministry of Higher Education's official 2026/2027 guide. Free, no sign-up, and nothing you type is saved or sent.</p>
+    <div class="hint"><button type="button" class="button" id="example">Try example grades</button><p id="hint" aria-live="polite">Not sure how it works? Start with an example.</p></div>
+
+    <h2 id="h-grades">Your SPM grades</h2>
+    <p class="note">Real or trial results.</p>
+    <div class="grades" id="grades"></div>
+    <div class="adders" id="adders" role="group" aria-label="Add a subject"></div>
+    <label class="other">Another subject <select id="other"></select></label>
+
+    <fieldset><legend>When did you take SPM?</legend>
+      <label><input type="radio" name="year" value="A" checked> This year</label>
+      <label><input type="radio" name="year" value="B"> An earlier year</label></fieldset>
+    <fieldset><legend>Are you Bumiputera?</legend>
+      <label><input type="radio" name="bumiputera" value="yes"> Yes</label>
+      <label><input type="radio" name="bumiputera" value="no"> No</label>
+      <label><input type="radio" name="bumiputera" value="" checked> Prefer not to say</label>
+      <p class="note">134 of the 363 programmes take only Malay, Sabah and Sarawak native, and Orang Asli students. "No" leaves them out.</p></fieldset>
+    <fieldset><legend>Which fields do you like? <span>Optional, choose any</span></legend>
+      <p class="note">The strip shows example degree-level jobs in each field, by how much of the work AI tools could do. It is not a reason to choose or avoid a field.</p>
+      <ul class="legend" id="like-legend"></ul>
+      <div class="likes" id="likes"></div>
+      <p class="note">Want to go deeper? <a href="https://ishafizan.github.io/ai-jobs/#edu" target="_blank" rel="noopener">Compare 44 courses by the jobs they lead to</a> (opens in a new tab, US data).</p></fieldset>
+
+    <p class="error" id="error" aria-live="polite"></p>
+    <div class="submit"><button type="submit" class="primary" id="submit">Show my paths</button></div>
+  </form>
+
+  <div id="bar" class="mybar" hidden><p id="mine"></p><button type="button" class="button" id="edit">Change</button></div>
+
+  <div id="results" hidden>
+    <h1 id="headline" tabindex="-1"></h1>
+    <p class="note" id="sub"></p>
+    <label class="pick" for="field">I am interested in <select id="field"></select></label>
+    <div class="tabs" role="tablist" aria-label="Your results" id="tabs"></div>
+    <div id="tab" role="tabpanel" tabindex="-1"></div>
+  </div>
+  </div>
+
+  <div id="view-programmes" hidden>
+  <header>
+    <h1 id="h-programmes" tabindex="-1">Search all programmes</h1>
+    <p>For looking up one programme by name, code or institution. To see what your grades open, <a href="#my-results">go to your results</a>.</p>
+    <p class="note">Every public programme for SPM leavers in the official 2026/2027 guide, checked 30 December 2026. Rules can change, so check the <a href="https://online.mohe.gov.my/epanduan/ProgramPengajian/kategoriCalon/A?jenprog=spm">official guide</a> before you apply. Meeting the minimum is not an offer.</p>
+  </header>
+
+  <form class="filters" id="filters" aria-label="Filters">
+    <label class="wide">Search <input type="search" name="text" placeholder="English or Malay, such as nursing" autocomplete="off"></label>
+    <label>Level <select name="level"></select></label>
+    <label>Institution <select name="institution"></select></label>
+    <label>SPM taken <select name="year">
+      <option value="">Any year</option><option value="A">This year</option><option value="B">An earlier year</option></select></label>
+    <label>Interview or test <select name="interview">
+      <option value="">Either</option><option value="no">Not needed</option><option value="yes">Needed</option></select></label>
+    <label>Bumiputera only <select name="bumiputera">
+      <option value="">Either</option><option value="no">No</option><option value="yes">Yes</option></select></label>
+  </form>
+  <div class="active"><p id="count" aria-live="polite" aria-atomic="true"></p><span id="chips"></span><button type="button" class="button" id="clear" hidden>Clear all</button></div>
+
+  <section aria-label="Totals"><dl class="totals" id="totals"></dl></section>
+
+  <section aria-labelledby="h-groups">
+    <h2 id="h-groups">Programmes by field</h2>
+    <p class="note">Choose a field to filter the list below. Choose it again to undo.</p>
+    <ul class="legend" id="legend"></ul>
+    <div class="chart" id="chart"></div>
+    <details><summary>See the counts as a table</summary><div class="scroll" id="counts"></div></details>
+  </section>
+
+  <section aria-labelledby="h-list">
+    <h2 id="h-list">Programmes</h2>
+    <p class="note">Average merit is from the guide. It is not a cut-off, and merit alone does not guarantee a place.</p>
+    <table class="list"><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table>
+    <p id="none" hidden>No programme matches. Try one word, in English or Malay, or remove a filter.</p>
+    <button type="button" class="button" id="more" hidden></button> <button type="button" class="button" id="fewer" hidden>Show fewer</button>
+  </section>
+
+  <section aria-labelledby="h-jobs">
+    <h2 id="h-jobs">First jobs: engineering &amp; building</h2>
+    <p class="note">Draft matches for certificates and diplomas, by kind of work. The other fields come later. "Nearest match" means the jobs listed are the closest the data has, not an exact fit.</p>
+    <div id="legend-programmes"></div>
+    <div class="seg" id="match" role="group" aria-label="Show">
+      <button type="button" data-match="" aria-pressed="true">All</button><button type="button" data-match="good" aria-pressed="false">Good match</button><button type="button" data-match="close" aria-pressed="false">Nearest match</button></div>
+    <ul class="families" id="families"></ul>
+  </section>
+
+  </div>
+
+  <button type="button" class="susu" id="susu"><svg viewBox="5 0 34 54" width="33" height="52" aria-hidden="true"><clipPath id="glass"><path d="M9 9h26l-3 39a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3z"/></clipPath><g clip-path="url(#glass)"><g class="fill"><path fill="#f08a2c" d="M6 36h34v50H6z"/><path fill="#fbdcb4" d="M6 37v-3q3-4 6-1 3-4 6-1 4-4 7 0 3-3 6 0 4-3 9 1v4z"/></g></g><path class="ln" d="M9 9h26l-3 39a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3zM22 30 27 3h7"/></svg><span><b>Belanja carrot susu</b><small>For parents, only if this helped. No pressure.</small></span></button>
+
+  <footer>
+    <p>Meeting the minimum is not an offer. Always check the <a href="https://online.mohe.gov.my/epanduan/ProgramPengajian/kategoriCalon/A?jenprog=spm">official guide</a> before you apply. Independent project, not affiliated with the ministry or any university.</p>
+    <details><summary>Sources and limits</summary>
+    <p>Programmes, rules and average merit are from <a href="https://online.mohe.gov.my/epanduan/ProgramPengajian/kategoriCalon/A?jenprog=spm">e-Panduan UPUOnline</a>, Ministry of Higher Education, session 2026/2027, checked 30 December 2026. They can change, so always check the guide. English programme names are unofficial, and the fields are this site's own grouping.</p>
+    <p>AI exposure: International Labour Organization, 2025, through <a href="https://github.com/ishafizan/ai-jobs">ai-jobs</a>. Job names and study levels are from US data (O*NET), a stand-in for Malaysia. Job matches were drafted with AI help and are a judgement, not official.</p>
+    <p>UPU score: follows the ministry's SPM merit calculator and 2026/2027 circular. Form 6 schools: the Ministry of Education's list. Matriculation, Form 6 and money rules: each provider's own page, linked where it is used, checked 30 and 31 December 2026.</p>
+    <p>An independent project, not affiliated with the ministry or any university. No account, no ads, and nothing you choose here is stored or sent.</p>
+    </details>
+  </footer>
+</main>
+<dialog id="panel" aria-labelledby="p-name"><div id="panel-body"></div></dialog>
+<dialog id="belanja" aria-labelledby="h-belanja">
+  <div class="phead"><h2 id="h-belanja" tabindex="-1">Belanja carrot susu</h2><button type="button" class="button" id="belanja-close">Close</button></div>
+  <p>I am a small-time data scientist in Malaysia, and I count things for food. This site is free, and it stays free whether you give or not. If it helped your family, you are welcome to belanja me a carrot susu.</p>
+  <p class="status"><b>Students:</b> keep your money. Send this site to a friend instead. That helps more.</p>
+  <div class="give">
+    <figure><img src="support/duitnow-qr.png" width="225" height="225" loading="lazy" alt="DuitNow QR code for contributions">
+      <figcaption><h3>DuitNow QR</h3><p class="note">Scan it with a Malaysian banking app or e-wallet, then enter any amount. The payment goes to Ishafizan Bin Ishak. On your phone? Take a screenshot, then upload it from your gallery on your app's scan screen.</p></figcaption></figure>
+    <figure><img src="support/paypal-qr.png" width="225" height="225" loading="lazy" alt="PayPal QR code for contributions">
+      <figcaption><h3>PayPal</h3><p class="note">Scan it, or <a href="https://www.paypal.com/qrcodes/p2pqrc/2HJV9V8899ZCJ" target="_blank" rel="noopener">open the PayPal page</a>. The payment goes to Ishafizan bin Ishak. PayPal may charge a fee or convert the currency.</p></figcaption></figure>
+  </div>
+  <p class="note">Giving is voluntary. It does not change what this site shows, and no university, college or sponsor pays to be here. Check the name in your app before you pay. Anyone can copy this page, so use only the original.</p>
+</dialog>
+<div id="tip" class="tip" hidden></div>
+<noscript><p>This page needs JavaScript. The official guide is at online.mohe.gov.my/epanduan.</p></noscript>
+<script type="module" src="app/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,755 @@
+{
+ "meta": {
+  "checked": "2026-12-31",
+  "note": "Written by hand from each provider's own page. States without 'checked' have a link only: their rules have not been read yet."
+ },
+ "aid": [
+  {
+   "id": "jpa-ppn",
+   "name": "Program Penajaan Nasional (PPN)",
+   "by": "JPA",
+   "type": "convertible loan",
+   "study": "Degree at a top university overseas",
+   "what": "Preparation course and first degree.",
+   "source": "https://penajaan.jpa.gov.my/info-penajaan/latihan-sebelum-perkhidmatan/program-pelajar/program-penajaan-nasional-ppn.html",
+   "checked": "2026-12-31",
+   "this_year": true,
+   "ways": [
+    {
+     "for": "engineering or science",
+     "need": "9 A+, including eight named subjects, and nothing below A-",
+     "count": [
+      9,
+      "A+"
+     ],
+     "named": [
+      [
+       "bahasa-melayu",
+       "A+"
+      ],
+      [
+       "bahasa-inggeris",
+       "A+"
+      ],
+      [
+       "sejarah",
+       "A+"
+      ],
+      [
+       "matematik",
+       "A+"
+      ],
+      [
+       "matematik-tambahan",
+       "A+"
+      ],
+      [
+       "fizik",
+       "A+"
+      ],
+      [
+       "kimia",
+       "A+"
+      ],
+      [
+       [
+        "pendidikan-islam",
+        "pendidikan-moral",
+        "pendidikan-syariah-islamiah",
+        "pendidikan-al-quran-dan-al-sunnah",
+        "tasawwur-islam"
+       ],
+       "A+"
+      ]
+     ],
+     "floor": "A-"
+    },
+    {
+     "for": "other fields",
+     "need": "8 A+, including six named subjects, and nothing below A-",
+     "count": [
+      8,
+      "A+"
+     ],
+     "named": [
+      [
+       "bahasa-melayu",
+       "A+"
+      ],
+      [
+       "bahasa-inggeris",
+       "A+"
+      ],
+      [
+       "sejarah",
+       "A+"
+      ],
+      [
+       "matematik",
+       "A+"
+      ],
+      [
+       "sains",
+       "A+"
+      ],
+      [
+       [
+        "pendidikan-islam",
+        "pendidikan-moral",
+        "pendidikan-syariah-islamiah",
+        "pendidikan-al-quran-dan-al-sunnah",
+        "tasawwur-islam"
+       ],
+       "A+"
+      ]
+     ],
+     "floor": "A-"
+    }
+   ],
+   "also": [
+    "Priority for lower and middle income families",
+    "Under 19 on 31 December of the SPM year"
+   ]
+  },
+  {
+   "id": "jpa-lspm",
+   "name": "Lepasan SPM Dalam Negara (LSPM)",
+   "by": "JPA",
+   "type": "convertible loan",
+   "study": "Foundation, then a degree in Malaysia",
+   "what": "Preparation course and first degree.",
+   "source": "https://penajaan.jpa.gov.my/info-penajaan/latihan-sebelum-perkhidmatan/program-pelajar/program-khas-lepasan-sijil-pelajaran-malaysia-dalam-negara-lspm.html",
+   "checked": "2026-12-31",
+   "this_year": true,
+   "ways": [
+    {
+     "need": "9 A+ in any subjects",
+     "count": [
+      9,
+      "A+"
+     ]
+    }
+   ],
+   "also": [
+    "Priority for lower and middle income families",
+    "Under 19 on 31 December of the SPM year"
+   ]
+  },
+  {
+   "id": "jpa-jkpj",
+   "name": "Japan, Korea, France and Germany (JKPJ)",
+   "by": "JPA",
+   "type": "convertible loan",
+   "study": "Degree in one of the four countries",
+   "what": "Preparation course and first degree.",
+   "source": "https://penajaan.jpa.gov.my/info-penajaan/latihan-sebelum-perkhidmatan/program-pelajar/program-khas-jepun-korea-perancis-dan-jerman-jkpj.html",
+   "checked": "2026-12-31",
+   "this_year": true,
+   "ways": [],
+   "also": [
+    "Under 19 on 31 December of the SPM year"
+   ]
+  },
+  {
+   "id": "jpa-db40",
+   "name": "Dermasiswa B40 (DB40)",
+   "by": "JPA",
+   "type": "scholarship",
+   "study": "Diploma, including skills (TVET) diplomas",
+   "what": "For students from lower income families.",
+   "source": "https://penajaan.jpa.gov.my/info-penajaan/latihan-sebelum-perkhidmatan/program-pelajar/program-dermasiswa-b40-db40.html",
+   "checked": "2026-12-31",
+   "this_year": true,
+   "income": "b40",
+   "ways": [
+    {
+     "for": "public universities, polytechnics and some private colleges",
+     "need": "C in Bahasa Melayu, Sejarah and any 3 others",
+     "named": [
+      [
+       "bahasa-melayu",
+       "C"
+      ],
+      [
+       "sejarah",
+       "C"
+      ]
+     ],
+     "others": [
+      3,
+      "C"
+     ]
+    },
+    {
+     "for": "MARA skills colleges, ADTEC and IKTBN",
+     "need": "C in Bahasa Melayu, Sejarah and any 1 other",
+     "named": [
+      [
+       "bahasa-melayu",
+       "C"
+      ],
+      [
+       "sejarah",
+       "C"
+      ]
+     ],
+     "others": [
+      1,
+      "C"
+     ]
+    }
+   ],
+   "also": [
+    "You need an offer from the college first",
+    "The page does not say if it is open now"
+   ]
+  },
+  {
+   "id": "mara-ytp",
+   "name": "Young Talent Development Programme (YTP)",
+   "by": "MARA",
+   "type": "convertible loan",
+   "study": "Preparation course, then a degree here or overseas",
+   "what": "From preparation course to first degree.",
+   "source": "https://www.mara.gov.my/wp-content/uploads/2023/06/2.-SOALAN-LAZIM-PROGRAM-YTP-2023-lanjutan-tempoh.pdf",
+   "checked": "2026-12-31",
+   "this_year": true,
+   "bumiputera": true,
+   "ways": [
+    {
+     "for": "overseas",
+     "need": "7 A- or better",
+     "count": [
+      7,
+      "A-"
+     ]
+    },
+    {
+     "for": "Malaysia",
+     "need": "6 A- or better",
+     "count": [
+      6,
+      "A-"
+     ]
+    }
+   ],
+   "window": "31 March to 13 April 2026",
+   "window_note": "from news and guide sites, not MARA's page",
+   "also": [
+    "Grades are from MARA's 2023 FAQ. Each course also sets its own subjects"
+   ]
+  },
+  {
+   "id": "bnm",
+   "name": "Kijang Pre-University Scholarship",
+   "by": "Bank Negara Malaysia",
+   "type": "scholarship",
+   "study": "Pre-university, then a degree",
+   "what": "Pre-university at an approved college.",
+   "source": "https://www.bnm.gov.my/careers/scholarships/",
+   "checked": "2026-12-31",
+   "this_year": true,
+   "ways": [
+    {
+     "need": "8 subjects at A or A+",
+     "count": [
+      8,
+      "A"
+     ]
+    }
+   ],
+   "also": [
+    "CEFR English result",
+    "19 or under on 1 July",
+    "Leadership and activities"
+   ]
+  },
+  {
+   "id": "petronas",
+   "name": "PETRONAS Powering Knowledge Education Sponsorship",
+   "by": "PETRONAS",
+   "type": "sponsorship",
+   "study": "Degree at UTP, in Malaysia or overseas",
+   "what": "Study at UTP and other universities.",
+   "source": "https://www.petronas.com/careers/students-graduates",
+   "checked": "2026-12-31",
+   "this_year": true,
+   "ways": [
+    {
+     "for": "overseas",
+     "need": "4 A+ and 4 A",
+     "count": [
+      8,
+      "A"
+     ],
+     "top": [
+      4,
+      "A+"
+     ]
+    },
+    {
+     "for": "Malaysia",
+     "need": "8 A",
+     "count": [
+      8,
+      "A"
+     ],
+     "maybe": [
+      8,
+      "A-"
+     ]
+    }
+   ],
+   "window": "closed 10 April 2026",
+   "also": [
+    "CEFR English: B1 for Malaysia, C1 for overseas",
+    "The page does not say if any of it must be repaid. Ask"
+   ]
+  },
+  {
+   "id": "khazanah-global",
+   "name": "Khazanah Global Scholarship",
+   "by": "Yayasan Khazanah",
+   "type": "scholarship",
+   "study": "Pre-university, then a top university overseas",
+   "what": "Pre-university and degree.",
+   "source": "https://www.yayasankhazanah.com.my/scholarship-programmes/khazanah-global-scholarship-programme",
+   "checked": "2026-12-31",
+   "this_year": true,
+   "ways": [
+    {
+     "need": "8 subjects at A or A+, including Bahasa Melayu, English, History and Mathematics",
+     "count": [
+      8,
+      "A"
+     ],
+     "named": [
+      [
+       "bahasa-melayu",
+       "A"
+      ],
+      [
+       "bahasa-inggeris",
+       "A"
+      ],
+      [
+       "sejarah",
+       "A"
+      ],
+      [
+       "matematik",
+       "A"
+      ]
+     ]
+    }
+   ],
+   "window": "March or April each year",
+   "also": [
+    "Leadership and activities"
+   ]
+  },
+  {
+   "id": "khazanah-equity",
+   "name": "Khazanah Watan: Equity Pathway",
+   "by": "Yayasan Khazanah",
+   "type": "scholarship",
+   "study": "Foundation at an approved university in Malaysia",
+   "what": "Full scholarship for students from lower income families.",
+   "source": "https://www.yayasankhazanah.com.my/scholarship-programmes/khazanah-watan-scholarship-%E2%80%93-equity-pathway-programme",
+   "checked": "2026-12-31",
+   "this_year": true,
+   "income": "b40",
+   "ways": [
+    {
+     "need": "6 subjects at A- or better",
+     "count": [
+      6,
+      "A-"
+     ]
+    }
+   ],
+   "window": "March or April each year",
+   "also": [
+    "Leadership and activities"
+   ]
+  },
+  {
+   "id": "khazanah-acca",
+   "name": "Khazanah Watan: ACCA",
+   "by": "Yayasan Khazanah",
+   "type": "scholarship",
+   "study": "ACCA accounting qualification, straight from SPM",
+   "what": "Full scholarship.",
+   "source": "https://www.yayasankhazanah.com.my/scholarship-programmes/khazanah-watan-acca-scholarship-programme",
+   "checked": "2026-12-31",
+   "this_year": true,
+   "ways": [
+    {
+     "need": "6 subjects at A or A+",
+     "count": [
+      6,
+      "A"
+     ]
+    }
+   ],
+   "window": "March each year",
+   "also": [
+    "Leadership and activities"
+   ]
+  },
+  {
+   "id": "shell",
+   "name": "Shell Scholarship",
+   "by": "Shell Malaysia",
+   "type": "scholarship",
+   "study": "A-levels, then a degree",
+   "what": "Study here or overseas.",
+   "source": "https://www.shell.com.my/about-us/careers/early-careers/scholarships.html",
+   "checked": "2026-12-31",
+   "this_year": true,
+   "ways": [
+    {
+     "need": "8 subjects at A or A+",
+     "count": [
+      8,
+      "A"
+     ]
+    }
+   ],
+   "window": "31 March to 14 April 2026",
+   "also": [
+    "No other scholarship or loan",
+    "Leadership and activities"
+   ]
+  },
+  {
+   "id": "tnb",
+   "name": "PRIME Scholarship",
+   "by": "Yayasan Tenaga Nasional",
+   "type": "scholarship",
+   "study": "Degree at UNITEN or overseas",
+   "what": "Engineering, computing, business and energy fields.",
+   "source": "https://ytn.tnb.com.my/biasiswa-prime-scholarship/",
+   "checked": "2026-12-31",
+   "this_year": true,
+   "ways": [
+    {
+     "for": "overseas",
+     "need": "8 subjects at A or A+, in named subjects for each field",
+     "count": [
+      8,
+      "A"
+     ],
+     "named": [
+      [
+       "bahasa-melayu",
+       "A"
+      ],
+      [
+       "bahasa-inggeris",
+       "A"
+      ],
+      [
+       "sejarah",
+       "A"
+      ],
+      [
+       "matematik",
+       "A"
+      ]
+     ],
+     "soft": true
+    },
+    {
+     "for": "UNITEN",
+     "need": "A in English and Mathematics, and A- in Bahasa Melayu and other named subjects",
+     "named": [
+      [
+       "bahasa-inggeris",
+       "A"
+      ],
+      [
+       "matematik",
+       "A"
+      ],
+      [
+       "bahasa-melayu",
+       "A-"
+      ]
+     ],
+     "count": [
+      6,
+      "A-"
+     ],
+     "soft": true
+    }
+   ],
+   "also": [
+    "19 or under on 1 January",
+    "Each field names its own subjects, so read the page"
+   ]
+  },
+  {
+   "id": "ysd-tvet",
+   "name": "TVET Plantation and TVET Construction",
+   "by": "Yayasan Sime Darby",
+   "type": "sponsorship",
+   "study": "Skills certificate",
+   "what": "Two skills training programmes.",
+   "source": "https://yayasansimedarby.com/scholarship-information",
+   "checked": "2026-12-30",
+   "income": "5000",
+   "ways": [
+    {
+     "need": "3 credits",
+     "count": [
+      3,
+      "C"
+     ]
+    }
+   ],
+   "also": [
+    "25 or under",
+    "The page does not say if any of it must be repaid. Ask"
+   ]
+  },
+  {
+   "id": "ptptn",
+   "name": "PTPTN study loan",
+   "by": "PTPTN",
+   "type": "loan",
+   "study": "Diploma at a public university or polytechnic",
+   "what": "You repay it after your studies, with a charge.",
+   "source": "https://www.ptptn.gov.my/pinjaman-pendidikan/",
+   "checked": "2026-12-31",
+   "ways": [
+    {
+     "need": "No SPM grade of its own. You need an offer for a course PTPTN approves"
+    }
+   ],
+   "amounts": {
+    "str": "RM4,750 a year",
+    "mid": "RM3,560 a year",
+    "high": "RM2,380 a year"
+   },
+   "amount_note": "For a public diploma, by family income.",
+   "also": [
+    "Open a Simpan SSPN account first"
+   ]
+  },
+  {
+   "id": "ptptn-baek",
+   "name": "Biasiswa Anak eKasih (BAeK)",
+   "by": "PTPTN",
+   "type": "scholarship",
+   "study": "Diploma or degree at a public institution",
+   "what": "Turns the PTPTN loan into a scholarship.",
+   "source": "https://www.ptptn.gov.my/biasiswa-anak-ekasih-ptptn/",
+   "checked": "2026-12-31",
+   "income": "ekasih",
+   "ways": [
+    {
+     "need": "No SPM grade of its own. Your family must be listed in eKasih"
+    }
+   ],
+   "also": [
+    "Apply for the PTPTN loan first",
+    "25 or under",
+    "Full-time study"
+   ]
+  },
+  {
+   "id": "ptptn-wpp",
+   "name": "Advance before you register (WPP)",
+   "by": "PTPTN",
+   "type": "loan",
+   "study": "Diploma or degree at a public university or polytechnic",
+   "what": "RM1,500 early, to help with the first costs. It is part of the PTPTN loan.",
+   "source": "https://www.ptptn.gov.my/wang-pendahuluan-pinjaman-wpp/",
+   "checked": "2026-12-31",
+   "income": "str",
+   "ways": [
+    {
+     "need": "No SPM grade of its own. Your family must receive STR"
+    }
+   ],
+   "also": [
+    "Say yes to it in your UPU application"
+   ]
+  }
+ ],
+ "states": [
+  {
+   "state": "Johor",
+   "state_aid": {
+    "name": "Yayasan Pelajaran Johor",
+    "link": "https://portal.ypj.gov.my/bantuan-pendidikan/institusi-pengajian-tinggi/"
+   },
+   "zakat": {
+    "name": "Majlis Agama Islam Johor",
+    "link": "https://www.maij.gov.my/"
+   }
+  },
+  {
+   "state": "Kedah",
+   "state_aid": {
+    "name": "Kedah state study aid",
+    "link": "https://sppnk.kedah.gov.my/"
+   },
+   "zakat": {
+    "name": "Zakat Kedah",
+    "link": "https://www.zakatkedah.com.my/"
+   }
+  },
+  {
+   "state": "Kelantan",
+   "state_aid": {
+    "name": "Yayasan Kelantan Darulnaim (YAKIN)",
+    "link": ""
+   },
+   "zakat": {
+    "name": "Majlis Agama Islam Kelantan",
+    "link": "https://www.e-maik.my/v2/skim-bantuan/bantuan-melanjutkan-pelajaran-ke-ipt",
+    "what": "One-off help to start a foundation, diploma or degree, for families who qualify for zakat.",
+    "checked": "2026-12-31"
+   }
+  },
+  {
+   "state": "Melaka",
+   "state_aid": {
+    "name": "Tabung Amanah Pendidikan Negeri Melaka",
+    "link": "https://tapem.melaka.gov.my/pinjaman-wang-pengajian-tinggi"
+   },
+   "zakat": {
+    "name": "Majlis Agama Islam Melaka",
+    "link": "https://www.maim.gov.my/"
+   }
+  },
+  {
+   "state": "Negeri Sembilan",
+   "state_aid": {
+    "name": "Yayasan Negeri Sembilan loan",
+    "link": "https://www.yns.gov.my/v6/index.php/95-soalan-lazim",
+    "what": "Loan for a certificate, diploma or degree at a public institution. Born in the state, more than 8 years there, or a parent from there.",
+    "checked": "2026-12-31"
+   },
+   "zakat": {
+    "name": "Majlis Agama Islam Negeri Sembilan",
+    "link": "https://www.mains.gov.my/agihan/"
+   }
+  },
+  {
+   "state": "Pahang",
+   "state_aid": {
+    "name": "Yayasan Pahang loan",
+    "link": "https://www.yp.org.my/maklumat-pinjaman-pendidikan-yayasan-pahang/",
+    "what": "Loan of RM3,000 a year for a polytechnic diploma, from the second semester. Usually opens in May and December.",
+    "checked": "2026-12-31"
+   },
+   "zakat": {
+    "name": "Majlis Ugama Islam Pahang",
+    "link": "https://zakat4pengajian.muip.gov.my/appZ4P/"
+   }
+  },
+  {
+   "state": "Penang",
+   "state_aid": {
+    "name": "Penang state loan (ePPN)",
+    "link": "https://eppn.penang.gov.my/syarat",
+    "what": "Loan. Born in Penang, or at least 5 years at school there. Not for matriculation or pre-university. The 2026 round closed on 31 October.",
+    "checked": "2026-12-31"
+   },
+   "zakat": {
+    "name": "Zakat MAINPP",
+    "link": "https://zakat.mainpp.gov.my/bantuan-awal-pengajian-ipt/",
+    "what": "Help to start a full-time diploma or degree. Living in Penang for at least 1 year.",
+    "checked": "2026-12-31"
+   }
+  },
+  {
+   "state": "Perak",
+   "state_aid": {
+    "name": "Yayasan Perak",
+    "link": "https://yayasanperak.gov.my/"
+   },
+   "zakat": {
+    "name": "Majlis Agama Islam Perak",
+    "link": "https://bestari.maipk.gov.my/"
+   }
+  },
+  {
+   "state": "Perlis",
+   "state_aid": {
+    "name": "Dana Pendidikan Negeri Perlis",
+    "link": "https://www.perlis.gov.my/index.php/component/sppagebuilder/page/976"
+   },
+   "zakat": {
+    "name": "Majlis Agama Islam Perlis",
+    "link": "https://www.maips.gov.my/"
+   }
+  },
+  {
+   "state": "Sabah",
+   "state_aid": {
+    "name": "Yayasan Sabah",
+    "link": "https://www.yayasansabahgroup.org.my/bm/"
+   },
+   "zakat": {
+    "name": "Zakat Sabah",
+    "link": "https://appszakat.sabah.gov.my/"
+   }
+  },
+  {
+   "state": "Sarawak",
+   "state_aid": {
+    "name": "Yayasan Sarawak loan scholarship",
+    "link": "https://yayasansarawak.org.my/en/pinjaman/",
+    "what": "For a diploma or degree in Malaysia, with a UPU place. At least one parent from Sarawak, a credit in Bahasa Melayu, and no other sponsor.",
+    "checked": "2026-12-31"
+   },
+   "zakat": {
+    "name": "Tabung Baitulmal Sarawak",
+    "link": "https://www.tbs.org.my/"
+   }
+  },
+  {
+   "state": "Selangor",
+   "state_aid": {
+    "name": "Yayasan Selangor loan",
+    "link": "https://yayasanselangor.org.my/en/pinjaman-pelajaran-2/",
+    "what": "Loan for a full-time diploma or degree. You or a parent born in Selangor, or as the page sets out.",
+    "checked": "2026-12-31"
+   },
+   "zakat": {
+    "name": "Zakat Selangor",
+    "link": "https://www.zakatselangor.com.my/pendidikan/",
+    "what": "Help with study for families registered for zakat with the state. 25 or under.",
+    "checked": "2026-12-31"
+   }
+  },
+  {
+   "state": "Terengganu",
+   "state_aid": {
+    "name": "Yayasan Terengganu",
+    "link": "https://yt.gov.my/penajaan/"
+   },
+   "zakat": {
+    "name": "Majlis Agama Islam Terengganu",
+    "link": "https://www.maidam.gov.my/"
+   }
+  },
+  {
+   "state": "Kuala Lumpur, Putrajaya or Labuan",
+   "state_aid": {
+    "name": "Yayasan Wilayah Persekutuan",
+    "link": "https://www.yayasanwp.org/skim-bantuan-awal"
+   },
+   "zakat": {
+    "name": "Majlis Agama Islam Wilayah Persekutuan",
+    "link": "https://www.maiwp.gov.my/portal-main/bantuan-pendidikan",
+    "what": "Help for courses of 6 months or more, for students with no scholarship.",
+    "checked": "2026-12-31"
+   }
+  }
+ ]
+}

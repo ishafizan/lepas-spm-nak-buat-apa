@@ -1,0 +1,74 @@
+{
+ "note": "Field code (Bidang NEC) prefixes for each group. A code that fits no group stops the build.",
+ "groups": [
+  {
+   "group": "Engineering & building",
+   "nec": [
+    "07"
+   ]
+  },
+  {
+   "group": "Business & law",
+   "nec": [
+    "04",
+    "0311"
+   ]
+  },
+  {
+   "group": "Media & design",
+   "nec": [
+    "021",
+    "0323"
+   ]
+  },
+  {
+   "group": "Practical",
+   "nec": [
+    "10"
+   ]
+  },
+  {
+   "group": "People & society",
+   "nec": [
+    "01",
+    "022",
+    "023",
+    "0310",
+    "0322"
+   ]
+  },
+  {
+   "group": "Science & environment",
+   "nec": [
+    "05",
+    "08"
+   ],
+   "not": [
+    "0541",
+    "0542",
+    "0841"
+   ]
+  },
+  {
+   "group": "General foundation",
+   "nec": [
+    "00"
+   ]
+  },
+  {
+   "group": "Computing & maths",
+   "nec": [
+    "06",
+    "0541",
+    "0542"
+   ]
+  },
+  {
+   "group": "Health",
+   "nec": [
+    "09",
+    "0841"
+   ]
+  }
+ ]
+}

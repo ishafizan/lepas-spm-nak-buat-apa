@@ -1,0 +1,957 @@
+{
+ "meta": {
+  "checked": "2026-12-31",
+  "note": "Written by hand from the sources below. Rules use the format explained in scripts/build_data.py."
+ },
+ "matriculation": {
+  "session": "2026/2027",
+  "sources": [
+   "https://www.kmkj.matrik.edu.my/images/2026/MPPB%202026_2027/SOALAN%20LAZIM%20SESI%202627.pdf",
+   "https://www.moe.gov.my/storage/files/shares/Bahagian%20dan%20Unit/Bahagian%20Matrikulasi/Soalan%20Lazim%20Program%20Matrikulasi%20-%20Kemaskini%20Mei%202025.pdf"
+  ],
+  "portal": "https://matrikulasi.moe.gov.my",
+  "source_note": "Grades, colleges, fees and dates: 2026/2027 FAQ on a matriculation college site. Lists of optional subjects: the ministry's FAQ of May 2025.",
+  "streams": [
+   {
+    "id": "science",
+    "name": "Science",
+    "time": "1 year",
+    "fee": 499,
+    "rule": [
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "bahasa-melayu"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "bahasa-inggeris"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "E",
+      "from": [
+       [
+        "sejarah"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "B",
+      "from": [
+       [
+        "matematik"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "matematik-tambahan"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "kimia"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "fizik",
+        "biologi"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "science4",
+    "name": "Science, four semesters",
+    "time": "2 years",
+    "fee": 499,
+    "at": "science",
+    "note": "An older college page says only Bumiputera students can take this one. Check with the ministry.",
+    "rule": [
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "bahasa-melayu"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "bahasa-inggeris"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "E",
+      "from": [
+       [
+        "sejarah"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "matematik"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "E",
+      "from": [
+       [
+        "matematik-tambahan"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "E",
+      "from": [
+       [
+        "kimia"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "E",
+      "from": [
+       [
+        "fizik",
+        "biologi",
+        "sains-komputer"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "computing",
+    "name": "Computer science",
+    "time": "1 year",
+    "fee": 499,
+    "rule": [
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "bahasa-melayu"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "bahasa-inggeris"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "E",
+      "from": [
+       [
+        "sejarah"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "matematik"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "matematik-tambahan"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "sains-komputer"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "fizik"
+       ],
+       [
+        "kimia"
+       ],
+       [
+        "biologi"
+       ],
+       [
+        "sains"
+       ],
+       [
+        "sains-tambahan"
+       ],
+       [
+        "teknologi-kejuruteraan"
+       ],
+       [
+        "asas-kelestarian"
+       ],
+       [
+        "pertanian"
+       ],
+       [
+        "reka-cipta"
+       ],
+       [
+        "sains-sukan"
+       ],
+       [
+        "perniagaan"
+       ],
+       [
+        "prinsip-perakaunan"
+       ],
+       [
+        "grafik-komunikasi-teknikal"
+       ],
+       [
+        "tasawwur-islam"
+       ],
+       [
+        "pendidikan-syariah-islamiah"
+       ],
+       [
+        "lukisan-kejuruteraan"
+       ],
+       [
+        "ekonomi"
+       ],
+       [
+        "pengajian-kejuruteraan-awam"
+       ],
+       [
+        "pengajian-kejuruteraan-mekanikal"
+       ],
+       [
+        "pengajian-kejuruteraan-elektrik-dan-elektronik"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "engineering",
+    "name": "Engineering",
+    "time": "1 year",
+    "fee": 499,
+    "rule": [
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "bahasa-melayu"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "bahasa-inggeris"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "E",
+      "from": [
+       [
+        "sejarah"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "B",
+      "from": [
+       [
+        "matematik"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "matematik-tambahan"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "fizik"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "E",
+      "from": [
+       [
+        "kimia"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "biologi"
+       ],
+       [
+        "kimia"
+       ],
+       [
+        "asas-kelestarian"
+       ],
+       [
+        "pertanian"
+       ],
+       [
+        "sains-rumah-tangga"
+       ],
+       [
+        "reka-cipta"
+       ],
+       [
+        "sains-komputer"
+       ],
+       [
+        "sains-sukan"
+       ],
+       [
+        "lukisan-kejuruteraan"
+       ],
+       [
+        "geografi"
+       ],
+       [
+        "grafik-komunikasi-teknikal"
+       ],
+       [
+        "pendidikan-seni-visual"
+       ],
+       [
+        "pendidikan-syariah-islamiah"
+       ],
+       [
+        "pendidikan-al-quran-dan-al-sunnah"
+       ],
+       [
+        "prinsip-perakaunan"
+       ],
+       [
+        "ekonomi"
+       ],
+       [
+        "pengajian-keusahawanan"
+       ],
+       [
+        "perniagaan"
+       ],
+       [
+        "pengajian-kejuruteraan-awam"
+       ],
+       [
+        "pengajian-kejuruteraan-mekanikal"
+       ],
+       [
+        "pengajian-kejuruteraan-elektrik-dan-elektronik"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "accounting",
+    "name": "Accounting",
+    "time": "1 year",
+    "fee": 446,
+    "rule": [
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "bahasa-melayu"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "bahasa-inggeris"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "E",
+      "from": [
+       [
+        "sejarah"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "matematik"
+       ]
+      ]
+     },
+     {
+      "n": 3,
+      "min": "C",
+      "from": [
+       [
+        "fizik"
+       ],
+       [
+        "kimia"
+       ],
+       [
+        "biologi"
+       ],
+       [
+        "matematik-tambahan"
+       ],
+       [
+        "sains-komputer"
+       ],
+       [
+        "sains"
+       ],
+       [
+        "sains-tambahan"
+       ],
+       [
+        "asas-kelestarian"
+       ],
+       [
+        "pertanian"
+       ],
+       [
+        "sains-rumah-tangga"
+       ],
+       [
+        "reka-cipta"
+       ],
+       [
+        "sains-sukan"
+       ],
+       [
+        "geografi"
+       ],
+       [
+        "prinsip-perakaunan"
+       ],
+       [
+        "ekonomi"
+       ],
+       [
+        "perniagaan"
+       ],
+       [
+        "pengajian-keusahawanan"
+       ],
+       [
+        "tasawwur-islam"
+       ],
+       [
+        "usul-al-din"
+       ],
+       [
+        "pendidikan-syariah-islamiah"
+       ],
+       [
+        "pendidikan-al-quran-dan-al-sunnah"
+       ],
+       [
+        "al-syariah"
+       ],
+       [
+        "pendidikan-seni-visual"
+       ],
+       [
+        "grafik-komunikasi-teknikal"
+       ],
+       [
+        "lukisan-kejuruteraan"
+       ],
+       [
+        "lukisan"
+       ],
+       [
+        "reka-bentuk-kraf"
+       ],
+       [
+        "reka-bentuk-industri"
+       ],
+       [
+        "reka-bentuk-grafik"
+       ],
+       [
+        "multimedia-kreatif"
+       ],
+       [
+        "hifz-al-quran"
+       ],
+       [
+        "maharat-al-quran"
+       ],
+       [
+        "pengajian-kejuruteraan-awam"
+       ],
+       [
+        "pengajian-kejuruteraan-mekanikal"
+       ],
+       [
+        "pengajian-kejuruteraan-elektrik-dan-elektronik"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "professional",
+    "name": "Professional accounting",
+    "time": "1 year",
+    "fee": 446,
+    "bumiputera": true,
+    "unsure": true,
+    "note": "Also needs an aptitude test and an interview. ACCA books and exam fees are extra.",
+    "rule": [
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "bahasa-melayu"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "A-",
+      "from": [
+       [
+        "bahasa-inggeris"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "E",
+      "from": [
+       [
+        "sejarah"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "A",
+      "from": [
+       [
+        "matematik"
+       ]
+      ]
+     },
+     {
+      "n": 1,
+      "min": "C",
+      "from": [
+       [
+        "matematik-tambahan"
+       ]
+      ]
+     },
+     {
+      "n": 3,
+      "min": "A",
+      "from": "any",
+      "except": [
+       "bahasa-melayu",
+       "bahasa-inggeris",
+       "sejarah",
+       "matematik"
+      ]
+     }
+    ]
+   }
+  ],
+  "colleges": [
+   {
+    "name": "Kolej Matrikulasi Johor",
+    "state": "Johor",
+    "streams": [
+     "science",
+     "accounting",
+     "computing"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Kejuruteraan Johor",
+    "state": "Johor",
+    "streams": [
+     "engineering"
+    ]
+   },
+   {
+    "name": "Kolej MARA Kuala Nerang",
+    "state": "Kedah",
+    "streams": [
+     "accounting"
+    ]
+   },
+   {
+    "name": "Kolej MARA Kulim",
+    "state": "Kedah",
+    "streams": [
+     "science"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Kedah",
+    "state": "Kedah",
+    "streams": [
+     "science",
+     "accounting",
+     "computing"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Kejuruteraan Kedah",
+    "state": "Kedah",
+    "streams": [
+     "engineering"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Kelantan",
+    "state": "Kelantan",
+    "streams": [
+     "science",
+     "accounting",
+     "computing"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Labuan",
+    "state": "Labuan",
+    "streams": [
+     "science",
+     "accounting",
+     "computing"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Melaka",
+    "state": "Melaka",
+    "streams": [
+     "science",
+     "accounting"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Negeri Sembilan",
+    "state": "Negeri Sembilan",
+    "streams": [
+     "science",
+     "accounting",
+     "computing"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Kejuruteraan Pahang",
+    "state": "Pahang",
+    "streams": [
+     "engineering"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Pahang",
+    "state": "Pahang",
+    "streams": [
+     "science",
+     "accounting"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Pulau Pinang",
+    "state": "Penang",
+    "streams": [
+     "science",
+     "accounting"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Perak",
+    "state": "Perak",
+    "streams": [
+     "science",
+     "accounting",
+     "computing"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Perlis",
+    "state": "Perlis",
+    "streams": [
+     "science",
+     "accounting"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Sarawak",
+    "state": "Sarawak",
+    "streams": [
+     "science"
+    ]
+   },
+   {
+    "name": "Kolej Matrikulasi Selangor",
+    "state": "Selangor",
+    "streams": [
+     "science",
+     "accounting",
+     "professional"
+    ]
+   }
+  ],
+  "allowance": "Students who qualify get RM250 a month for 10 months, RM2,500 a year. You live at the college.",
+  "fees_note": "MARA colleges may charge differently.",
+  "dates": "Last cycle: 10 December 2025 to 10 February 2026, then 31 March to 4 April 2026.",
+  "conditions": "Malaysian, under 20 when you apply, and taking SPM this year."
+ },
+ "form6": {
+  "sources": [
+   "https://www.moe.gov.my/syarat-kemasukan",
+   "https://sites.google.com/moe-dl.edu.my/osct6my/syarat-kemasukan/syarat-khas/bidang-sains",
+   "https://sites.google.com/moe-dl.edu.my/osct6my/syarat-kemasukan/syarat-khas/bidang-sains-sosial"
+  ],
+  "schools": "https://sites.google.com/moe-dl.edu.my/osct6my/pilih-negeri",
+  "offers": "https://sst6.moe.gov.my",
+  "source_note": "The ministry's Form 6 pages. They do not say which year they are for.",
+  "conditions": "A credit in Bahasa Melayu, and aged 17 to 20 on 1 January.",
+  "streams": [
+   {
+    "id": "science",
+    "name": "Science",
+    "limit": 18,
+    "groups": [
+     [
+      "matematik",
+      "matematik-tambahan"
+     ],
+     [
+      "fizik"
+     ],
+     [
+      "kimia"
+     ],
+     [
+      "biologi"
+     ],
+     [
+      "lukisan-kejuruteraan",
+      "pengajian-kejuruteraan-awam",
+      "pengajian-kejuruteraan-mekanikal",
+      "pengajian-kejuruteraan-elektrik-dan-elektronik",
+      "reka-cipta",
+      "sains-sukan",
+      "sains-rumah-tangga",
+      "sains-komputer",
+      "grafik-komunikasi-teknikal"
+     ]
+    ]
+   },
+   {
+    "id": "social",
+    "name": "Social science (arts)",
+    "limit": 12,
+    "groups": [
+     [
+      "bahasa-melayu"
+     ],
+     [
+      "bahasa-inggeris"
+     ],
+     [
+      "kesusasteraan-melayu",
+      "kesusasteraan-inggeris",
+      "kesusasteraan-melayu-komunikatif"
+     ],
+     [
+      "sejarah"
+     ],
+     [
+      "geografi",
+      "pendidikan-seni-visual"
+     ],
+     [
+      "seni-halus-2d",
+      "seni-halus-3d",
+      "lukisan",
+      "reka-bentuk-grafik",
+      "reka-bentuk-industri",
+      "reka-bentuk-kraf",
+      "pendidikan-muzik",
+      "tarian",
+      "lakonan",
+      "alat-muzik-utama",
+      "aural-dan-teori-muzik",
+      "muzik-komputer",
+      "koreografi-tari",
+      "apresiasi-tari",
+      "sinografi",
+      "penulisan-skrip",
+      "produksi-seni-persembahan",
+      "sejarah-dan-pengurusan-seni",
+      "multimedia-kreatif"
+     ],
+     [
+      "pendidikan-islam",
+      "pendidikan-moral"
+     ],
+     [
+      "matematik",
+      "matematik-tambahan"
+     ],
+     [
+      "prinsip-perakaunan"
+     ],
+     [
+      "sains",
+      "sains-tambahan"
+     ],
+     [
+      "pembinaan-domestik",
+      "pembuatan-perabot",
+      "kerja-paip-domestik",
+      "pendawaian-domestik",
+      "kimpalan-arka-dan-gas",
+      "menservis-automobil",
+      "menservis-motosikal",
+      "menservis-peralatan-elektrik-domestik",
+      "menservis-peralatan-penyejukan-dan-penyamanan-udara",
+      "rekaan-dan-jahitan-pakaian",
+      "katering-dan-penyajian",
+      "pemprosesan-makanan",
+      "penjagaan-muka-dan-penggayaan-rambut",
+      "asuhan-dan-pendidikan-awal-kanak-kanak",
+      "gerontologi-asas-dan-perkhidmatan-geriatrik",
+      "landskap-dan-nurseri",
+      "akuakultur-dan-haiwan-rekreasi",
+      "tanaman-makanan",
+      "produksi-reka-tanda",
+      "hiasan-dalaman",
+      "produksi-multimedia"
+     ],
+     [
+      "tasawwur-islam",
+      "pendidikan-al-quran-dan-al-sunnah",
+      "pendidikan-syariah-islamiah",
+      "usul-al-din",
+      "al-syariah"
+     ],
+     [
+      "hifz-al-quran",
+      "maharat-al-quran"
+     ],
+     [
+      "bahasa-cina",
+      "bahasa-tamil",
+      "bahasa-arab",
+      "bahasa-iban",
+      "bahasa-kadazandusun",
+      "bahasa-semai",
+      "kesusasteraan-cina",
+      "kesusasteraan-tamil"
+     ],
+     [
+      "pengajian-keusahawanan",
+      "sains-sukan",
+      "sains-rumah-tangga",
+      "sains-komputer",
+      "grafik-komunikasi-teknikal",
+      "asas-kelestarian",
+      "pertanian",
+      "ekonomi",
+      "perniagaan"
+     ]
+    ]
+   }
+  ]
+ }
+}

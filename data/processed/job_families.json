@@ -1,0 +1,865 @@
+{
+ "meta": {
+  "status": "draft",
+  "groups": [
+   "Engineering & building"
+  ],
+  "session": "2026/2027",
+  "note": "Drafted with AI help from programme names and field codes. A judgement, not official. Job list and level: US (O*NET). AI exposure: ILO 2025, through ai-jobs."
+ },
+ "families": [
+  {
+   "family": "Chemical & process",
+   "match": "good",
+   "degree_course": "Chemical engineering",
+   "first_jobs": [
+    {
+     "job": "Chemical Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Chemical Plant and System Operators",
+     "level": 2,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+     "level": 2,
+     "exposure": "Minimal"
+    },
+    {
+     "job": "Occupational Health and Safety Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Oil, gas & petrochemical",
+   "match": "good",
+   "degree_course": "Chemical engineering",
+   "first_jobs": [
+    {
+     "job": "Chemical Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Petroleum Pump System Operators, Refinery Operators, and Gaugers",
+     "level": 2,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Chemical Plant and System Operators",
+     "level": 2,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Laboratory",
+   "match": "good",
+   "degree_course": "Chemistry",
+   "first_jobs": [
+    {
+     "job": "Chemical Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+     "level": 2,
+     "exposure": "Minimal"
+    }
+   ]
+  },
+  {
+   "family": "Electrical power",
+   "match": "good",
+   "degree_course": "Electrical engineering",
+   "first_jobs": [
+    {
+     "job": "Electricians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Electrical and Electronic Engineering Technologists and Technicians",
+     "level": 3,
+     "exposure": "Minimal"
+    },
+    {
+     "job": "Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Electrical and Electronics Drafters",
+     "level": 3,
+     "exposure": "Minimal"
+    }
+   ]
+  },
+  {
+   "family": "Solar & green energy",
+   "match": "good",
+   "degree_course": "Electrical engineering",
+   "first_jobs": [
+    {
+     "job": "Solar Photovoltaic Installers",
+     "level": 2,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Electricians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Wind Turbine Service Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Electronics & automation",
+   "match": "good",
+   "degree_course": "Electrical engineering",
+   "first_jobs": [
+    {
+     "job": "Electrical and Electronic Engineering Technologists and Technicians",
+     "level": 3,
+     "exposure": "Minimal"
+    },
+    {
+     "job": "Electrical and Electronics Repairers, Commercial and Industrial Equipment",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Control and Valve Installers and Repairers, Except Mechanical Door",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Telecommunications",
+   "match": "good",
+   "degree_course": "Electrical engineering",
+   "first_jobs": [
+    {
+     "job": "Telecommunications Equipment Installers and Repairers, Except Line Installers",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Radio, Cellular, and Tower Equipment Installers and Repairers",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Telecommunications Line Installers and Repairers",
+     "level": 2,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Computer hardware & devices",
+   "match": "close",
+   "degree_course": "Computer science",
+   "first_jobs": [
+    {
+     "job": "Computer, Automated Teller, and Office Machine Repairers",
+     "level": 2,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Computer User Support Specialists",
+     "level": 3,
+     "exposure": "Moderate"
+    },
+    {
+     "job": "Electrical and Electronic Engineering Technologists and Technicians",
+     "level": 3,
+     "exposure": "Minimal"
+    }
+   ]
+  },
+  {
+   "family": "Medical electronics",
+   "match": "good",
+   "degree_course": "Electrical engineering",
+   "first_jobs": [
+    {
+     "job": "Medical Equipment Repairers",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Electrical and Electronic Engineering Technologists and Technicians",
+     "level": 3,
+     "exposure": "Minimal"
+    }
+   ]
+  },
+  {
+   "family": "Sound & lighting",
+   "match": "good",
+   "degree_course": null,
+   "first_jobs": [
+    {
+     "job": "Audio and Video Technicians",
+     "level": 3,
+     "exposure": "Minimal"
+    },
+    {
+     "job": "Sound Engineering Technicians",
+     "level": 3,
+     "exposure": "Minimal"
+    },
+    {
+     "job": "Audiovisual Equipment Installers and Repairers",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Rail signalling",
+   "match": "good",
+   "degree_course": "Electrical engineering",
+   "first_jobs": [
+    {
+     "job": "Signal and Track Switch Repairers",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Electrical and Electronic Engineering Technologists and Technicians",
+     "level": 3,
+     "exposure": "Minimal"
+    }
+   ]
+  },
+  {
+   "family": "Mechatronics",
+   "match": "good",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Electro-Mechanical and Mechatronics Technologists and Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Industrial Machinery Mechanics",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Electrical and Electronics Repairers, Commercial and Industrial Equipment",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Mechanical",
+   "match": "good",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Mechanical Engineering Technologists and Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Industrial Machinery Mechanics",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Mechanical Drafters",
+     "level": 3,
+     "exposure": "Minimal"
+    },
+    {
+     "job": "First-Line Supervisors of Mechanics, Installers, and Repairers",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Mechanical design",
+   "match": "good",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Mechanical Drafters",
+     "level": 3,
+     "exposure": "Minimal"
+    },
+    {
+     "job": "Mechanical Engineering Technologists and Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Computer Numerically Controlled Tool Programmers",
+     "level": 2,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Power plant",
+   "match": "good",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Power Plant Operators",
+     "level": 2,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Stationary Engineers and Boiler Operators",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Industrial Machinery Mechanics",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Farm machinery",
+   "match": "good",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Farm Equipment Mechanics and Service Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Industrial Machinery Mechanics",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Air conditioning & refrigeration",
+   "match": "good",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Maintenance and Repair Workers, General",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Manufacturing & machining",
+   "match": "good",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Industrial Engineering Technologists and Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Computer Numerically Controlled Tool Programmers",
+     "level": 2,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Machinists",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "First-Line Supervisors of Production and Operating Workers",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Packaging",
+   "match": "close",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Industrial Engineering Technologists and Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Packaging and Filling Machine Operators and Tenders",
+     "level": 2,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Industrial Machinery Mechanics",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Materials",
+   "match": "close",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Mechanical Engineering Technologists and Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+     "level": 2,
+     "exposure": "Minimal"
+    },
+    {
+     "job": "Industrial Engineering Technologists and Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Plastics & polymer",
+   "match": "close",
+   "degree_course": "Chemical engineering",
+   "first_jobs": [
+    {
+     "job": "Chemical Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",
+     "level": 2,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+     "level": 2,
+     "exposure": "Minimal"
+    }
+   ]
+  },
+  {
+   "family": "Industrial maintenance",
+   "match": "good",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Industrial Machinery Mechanics",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Machinists",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Welders, Cutters, Solderers, and Brazers",
+     "level": 2,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Vehicles",
+   "match": "good",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Automotive Service Technicians and Mechanics",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "First-Line Supervisors of Mechanics, Installers, and Repairers",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Bus and Truck Mechanics and Diesel Engine Specialists",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Motorcycles",
+   "match": "good",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Motorcycle Mechanics",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Automotive Service Technicians and Mechanics",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Aircraft",
+   "match": "good",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Aircraft Mechanics and Service Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Avionics Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Ship design",
+   "match": "close",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Ship Engineers",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Motorboat Mechanics and Service Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Mechanical Drafters",
+     "level": 3,
+     "exposure": "Minimal"
+    }
+   ]
+  },
+  {
+   "family": "Shipbuilding",
+   "match": "close",
+   "degree_course": "Mechanical engineering",
+   "first_jobs": [
+    {
+     "job": "Structural Metal Fabricators and Fitters",
+     "level": 2,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Welders, Cutters, Solderers, and Brazers",
+     "level": 2,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Ship Engineers",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Mechanical Drafters",
+     "level": 3,
+     "exposure": "Minimal"
+    }
+   ]
+  },
+  {
+   "family": "Marine electrical",
+   "match": "close",
+   "degree_course": "Electrical engineering",
+   "first_jobs": [
+    {
+     "job": "Electrical and Electronics Installers and Repairers, Transportation Equipment",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Ship Engineers",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Civil & construction",
+   "match": "good",
+   "degree_course": "Civil engineering",
+   "first_jobs": [
+    {
+     "job": "Civil Engineering Technologists and Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "First-Line Supervisors of Construction Trades and Extraction Workers",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Architectural and Civil Drafters",
+     "level": 3,
+     "exposure": "Minimal"
+    },
+    {
+     "job": "Construction and Building Inspectors",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Building services & maintenance",
+   "match": "close",
+   "degree_course": "Civil engineering",
+   "first_jobs": [
+    {
+     "job": "Maintenance and Repair Workers, General",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Facilities Managers",
+     "level": 3,
+     "exposure": "Moderate"
+    }
+   ]
+  },
+  {
+   "family": "Quantity & building surveying",
+   "match": "close",
+   "degree_course": "Civil engineering",
+   "first_jobs": [
+    {
+     "job": "Construction and Building Inspectors",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Civil Engineering Technologists and Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Environmental",
+   "match": "close",
+   "degree_course": "Environmental science",
+   "first_jobs": [
+    {
+     "job": "Water and Wastewater Treatment Plant and System Operators",
+     "level": 2,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Occupational Health and Safety Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Chemical Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Food technology",
+   "match": "good",
+   "degree_course": null,
+   "first_jobs": [
+    {
+     "job": "Food Science Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+     "level": 2,
+     "exposure": "Minimal"
+    },
+    {
+     "job": "First-Line Supervisors of Production and Operating Workers",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Wood & furniture",
+   "match": "good",
+   "degree_course": null,
+   "first_jobs": [
+    {
+     "job": "Cabinetmakers and Bench Carpenters",
+     "level": 2,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Woodworking Machine Setters, Operators, and Tenders, Except Sawing",
+     "level": 2,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Furniture Finishers",
+     "level": 2,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Textiles",
+   "match": "close",
+   "degree_course": null,
+   "first_jobs": [
+    {
+     "job": "Fabric and Apparel Patternmakers",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+     "level": 2,
+     "exposure": "Minimal"
+    },
+    {
+     "job": "Textile Knitting and Weaving Machine Setters, Operators, and Tenders",
+     "level": 2,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Architecture (drafting)",
+   "match": "good",
+   "degree_course": "Architecture",
+   "first_jobs": [
+    {
+     "job": "Architectural and Civil Drafters",
+     "level": 3,
+     "exposure": "Minimal"
+    },
+    {
+     "job": "Construction and Building Inspectors",
+     "level": 3,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Architecture (degree)",
+   "match": "degree",
+   "degree_course": "Architecture",
+   "first_jobs": []
+  },
+  {
+   "family": "Landscape",
+   "match": "close",
+   "degree_course": null,
+   "first_jobs": [
+    {
+     "job": "First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Landscaping and Groundskeeping Workers",
+     "level": 2,
+     "exposure": "Not exposed"
+    }
+   ]
+  },
+  {
+   "family": "Interior design",
+   "match": "close",
+   "degree_course": null,
+   "first_jobs": [
+    {
+     "job": "Architectural and Civil Drafters",
+     "level": 3,
+     "exposure": "Minimal"
+    }
+   ]
+  },
+  {
+   "family": "Town planning",
+   "match": "close",
+   "degree_course": "Geography",
+   "first_jobs": [
+    {
+     "job": "Surveying and Mapping Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Architectural and Civil Drafters",
+     "level": 3,
+     "exposure": "Minimal"
+    }
+   ]
+  },
+  {
+   "family": "Land surveying & mapping",
+   "match": "good",
+   "degree_course": "Geography",
+   "first_jobs": [
+    {
+     "job": "Surveying and Mapping Technicians",
+     "level": 3,
+     "exposure": "Not exposed"
+    },
+    {
+     "job": "Architectural and Civil Drafters",
+     "level": 3,
+     "exposure": "Minimal"
+    }
+   ]
+  },
+  {
+   "family": "Property management",
+   "match": "close",
+   "degree_course": null,
+   "first_jobs": [
+    {
+     "job": "Real Estate Sales Agents",
+     "level": 2,
+     "exposure": "Minimal"
+    }
+   ]
+  }
+ ]
+}

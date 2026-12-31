@@ -1,0 +1,936 @@
+{
+ "meta": {
+  "status": "draft",
+  "groups": [
+   "Engineering & building"
+  ],
+  "session": "2026/2027",
+  "note": "Drafted with AI help from programme names and field codes. A judgement, not official. Job list and level: US (O*NET). AI exposure: ILO 2025, through ai-jobs."
+ },
+ "degrees": {
+  "Computing & maths": [
+   {
+    "course": "Computer science",
+    "jobs": [
+     {
+      "job": "Information Security Analysts",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Computer and Information Research Scientists",
+      "level": 5,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Computer Network Support Specialists",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Database Architects",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Computer Programmers",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Software Developers",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Software Quality Assurance Analysts and Testers",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Web and Digital Interface Designers",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Data Scientists",
+      "level": 4,
+      "exposure": "High"
+     }
+    ]
+   },
+   {
+    "course": "Software engineering",
+    "jobs": [
+     {
+      "job": "Computer Network Architects",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Database Architects",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Software Developers",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Software Quality Assurance Analysts and Testers",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Computer Hardware Engineers",
+      "level": 4,
+      "exposure": "Moderate"
+     }
+    ]
+   },
+   {
+    "course": "Data science",
+    "jobs": [
+     {
+      "job": "Computer and Information Research Scientists",
+      "level": 5,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Database Architects",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Software Developers",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Statisticians",
+      "level": 5,
+      "exposure": "High"
+     },
+     {
+      "job": "Data Scientists",
+      "level": 4,
+      "exposure": "High"
+     }
+    ]
+   },
+   {
+    "course": "Cybersecurity & networks",
+    "jobs": [
+     {
+      "job": "Computer Systems Analysts",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Information Security Analysts",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Computer Network Support Specialists",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Computer Network Architects",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Database Administrators",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Database Architects",
+      "level": 4,
+      "exposure": "High"
+     }
+    ]
+   },
+   {
+    "course": "Mathematics",
+    "jobs": [
+     {
+      "job": "Mathematicians",
+      "level": 5,
+      "exposure": "High"
+     },
+     {
+      "job": "Statisticians",
+      "level": 5,
+      "exposure": "High"
+     },
+     {
+      "job": "Data Scientists",
+      "level": 4,
+      "exposure": "High"
+     }
+    ]
+   },
+   {
+    "course": "Statistics",
+    "jobs": [
+     {
+      "job": "Actuaries",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Statisticians",
+      "level": 5,
+      "exposure": "High"
+     },
+     {
+      "job": "Data Scientists",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Survey Researchers",
+      "level": 5,
+      "exposure": "High"
+     }
+    ]
+   }
+  ],
+  "Engineering & building": [
+   {
+    "course": "Civil engineering",
+    "jobs": [
+     {
+      "job": "Civil Engineers",
+      "level": 4,
+      "exposure": "Not exposed"
+     }
+    ]
+   },
+   {
+    "course": "Mechanical engineering",
+    "jobs": [
+     {
+      "job": "Cost Estimators",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Aerospace Engineers",
+      "level": 4,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Mechanical Engineers",
+      "level": 4,
+      "exposure": "Not exposed"
+     }
+    ]
+   },
+   {
+    "course": "Electrical engineering",
+    "jobs": [
+     {
+      "job": "Aerospace Engineers",
+      "level": 4,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Computer Hardware Engineers",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Electrical Engineers",
+      "level": 4,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Electronics Engineers, Except Computer",
+      "level": 4,
+      "exposure": "Moderate"
+     }
+    ]
+   },
+   {
+    "course": "Chemical engineering",
+    "jobs": [
+     {
+      "job": "Chemical Engineers",
+      "level": 4,
+      "exposure": "Minimal"
+     },
+     {
+      "job": "Bioengineers and Biomedical Engineers",
+      "level": 4,
+      "exposure": "Not exposed"
+     }
+    ]
+   },
+   {
+    "course": "Architecture",
+    "jobs": [
+     {
+      "job": "Architects, Except Landscape and Naval",
+      "level": 5,
+      "exposure": "Minimal"
+     }
+    ]
+   }
+  ],
+  "Health": [
+   {
+    "course": "Medicine",
+    "jobs": [
+     {
+      "job": "Anesthesiologists",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Dermatologists",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Emergency Medicine Physicians",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Family Medicine Physicians",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "General Internal Medicine Physicians",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Neurologists",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Obstetricians and Gynecologists",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Pediatricians, General",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Physicians, Pathologists",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Psychiatrists",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Radiologists",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Ophthalmologists, Except Pediatric",
+      "level": 5,
+      "exposure": "Not exposed"
+     }
+    ]
+   },
+   {
+    "course": "Dentistry",
+    "jobs": [
+     {
+      "job": "Dentists, General",
+      "level": 5,
+      "exposure": "Not exposed"
+     }
+    ]
+   },
+   {
+    "course": "Pharmacy",
+    "jobs": [
+     {
+      "job": "Pharmacists",
+      "level": 5,
+      "exposure": "Minimal"
+     }
+    ]
+   },
+   {
+    "course": "Nursing",
+    "jobs": [
+     {
+      "job": "Registered Nurses",
+      "level": 4,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Nurse Practitioners",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Nurse Anesthetists",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Nurse Midwives",
+      "level": 5,
+      "exposure": "Minimal"
+     }
+    ]
+   },
+   {
+    "course": "Physiotherapy",
+    "jobs": [
+     {
+      "job": "Physical Therapists",
+      "level": 5,
+      "exposure": "Minimal"
+     }
+    ]
+   },
+   {
+    "course": "Nutrition & dietetics",
+    "jobs": [
+     {
+      "job": "Dietitians and Nutritionists",
+      "level": 5,
+      "exposure": "Minimal"
+     }
+    ]
+   },
+   {
+    "course": "Veterinary medicine",
+    "jobs": [
+     {
+      "job": "Veterinarians",
+      "level": 5,
+      "exposure": "Not exposed"
+     }
+    ]
+   }
+  ],
+  "Science & environment": [
+   {
+    "course": "Biology",
+    "jobs": [
+     {
+      "job": "Biological Technicians",
+      "level": 4,
+      "exposure": "Moderate"
+     }
+    ]
+   },
+   {
+    "course": "Chemistry",
+    "jobs": [
+     {
+      "job": "Chemists",
+      "level": 4,
+      "exposure": "Minimal"
+     }
+    ]
+   },
+   {
+    "course": "Physics",
+    "jobs": [
+     {
+      "job": "Physicists",
+      "level": 5,
+      "exposure": "Moderate"
+     }
+    ]
+   },
+   {
+    "course": "Environmental science",
+    "jobs": [
+     {
+      "job": "Compliance Officers",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Environmental Scientists and Specialists, Including Health",
+      "level": 4,
+      "exposure": "Minimal"
+     },
+     {
+      "job": "Environmental Science and Protection Technicians, Including Health",
+      "level": 4,
+      "exposure": "Moderate"
+     }
+    ]
+   },
+   {
+    "course": "Agriculture",
+    "jobs": [
+     {
+      "job": "Animal Scientists",
+      "level": 5,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Food Scientists and Technologists",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Soil and Plant Scientists",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Farm and Home Management Educators",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Conservation Scientists",
+      "level": 4,
+      "exposure": "Minimal"
+     }
+    ]
+   }
+  ],
+  "Business & law": [
+   {
+    "course": "Accounting",
+    "jobs": [
+     {
+      "job": "Accountants and Auditors",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Budget Analysts",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Credit Analysts",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Financial Examiners",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Statistical Assistants",
+      "level": 4,
+      "exposure": "High"
+     }
+    ]
+   },
+   {
+    "course": "Finance & banking",
+    "jobs": [
+     {
+      "job": "Compensation, Benefits, and Job Analysis Specialists",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Budget Analysts",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Credit Analysts",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Personal Financial Advisors",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Loan Officers",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Credit Counselors",
+      "level": 4,
+      "exposure": "High"
+     }
+    ]
+   },
+   {
+    "course": "Business administration",
+    "jobs": [
+     {
+      "job": "Cost Estimators",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Project Management Specialists",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Management Analysts",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Human Resources Specialists",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Logisticians",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Compensation, Benefits, and Job Analysis Specialists",
+      "level": 4,
+      "exposure": "Moderate"
+     }
+    ]
+   },
+   {
+    "course": "Marketing",
+    "jobs": [
+     {
+      "job": "Fundraisers",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Market Research Analysts and Marketing Specialists",
+      "level": 4,
+      "exposure": "High"
+     }
+    ]
+   },
+   {
+    "course": "Human resources",
+    "jobs": [
+     {
+      "job": "Compliance Officers",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Human Resources Specialists",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Labor Relations Specialists",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Compensation, Benefits, and Job Analysis Specialists",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Training and Development Specialists",
+      "level": 4,
+      "exposure": "Moderate"
+     }
+    ]
+   },
+   {
+    "course": "Economics",
+    "jobs": [
+     {
+      "job": "Economists",
+      "level": 5,
+      "exposure": "High"
+     },
+     {
+      "job": "Survey Researchers",
+      "level": 5,
+      "exposure": "High"
+     },
+     {
+      "job": "Social Science Research Assistants",
+      "level": 4,
+      "exposure": "High"
+     }
+    ]
+   },
+   {
+    "course": "Law",
+    "jobs": [
+     {
+      "job": "Lawyers",
+      "level": 5,
+      "exposure": "Minimal"
+     },
+     {
+      "job": "Judicial Law Clerks",
+      "level": 5,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Administrative Law Judges, Adjudicators, and Hearing Officers",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Arbitrators, Mediators, and Conciliators",
+      "level": 5,
+      "exposure": "Minimal"
+     },
+     {
+      "job": "Judges, Magistrate Judges, and Magistrates",
+      "level": 5,
+      "exposure": "Not exposed"
+     }
+    ]
+   }
+  ],
+  "People & society": [
+   {
+    "course": "Psychology",
+    "jobs": [
+     {
+      "job": "Industrial-Organizational Psychologists",
+      "level": 5,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Clinical and Counseling Psychologists",
+      "level": 5,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Social Science Research Assistants",
+      "level": 4,
+      "exposure": "High"
+     }
+    ]
+   },
+   {
+    "course": "Social work",
+    "jobs": [
+     {
+      "job": "Marriage and Family Therapists",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Child, Family, and School Social Workers",
+      "level": 4,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Healthcare Social Workers",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Mental Health and Substance Abuse Social Workers",
+      "level": 5,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Probation Officers and Correctional Treatment Specialists",
+      "level": 4,
+      "exposure": "Not exposed"
+     }
+    ]
+   },
+   {
+    "course": "Political science",
+    "jobs": [
+     {
+      "job": "Political Scientists",
+      "level": 5,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Social Science Research Assistants",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Economists",
+      "level": 5,
+      "exposure": "High"
+     }
+    ]
+   },
+   {
+    "course": "History",
+    "jobs": [
+     {
+      "job": "Historians",
+      "level": 5,
+      "exposure": "Moderate"
+     }
+    ]
+   },
+   {
+    "course": "Geography",
+    "jobs": [
+     {
+      "job": "Geographers",
+      "level": 4,
+      "exposure": "Moderate"
+     }
+    ]
+   },
+   {
+    "course": "Languages",
+    "jobs": [
+     {
+      "job": "Interpreters and Translators",
+      "level": 4,
+      "exposure": "High"
+     }
+    ]
+   },
+   {
+    "course": "Teaching (primary & preschool)",
+    "jobs": [
+     {
+      "job": "Elementary School Teachers, Except Special Education",
+      "level": 4,
+      "exposure": "Not exposed"
+     },
+     {
+      "job": "Kindergarten Teachers, Except Special Education",
+      "level": 4,
+      "exposure": "Not exposed"
+     }
+    ]
+   },
+   {
+    "course": "Teaching (secondary)",
+    "jobs": [
+     {
+      "job": "Secondary School Teachers, Except Special and Career/Technical Education",
+      "level": 4,
+      "exposure": "Not exposed"
+     }
+    ]
+   }
+  ],
+  "Media & design": [
+   {
+    "course": "Journalism",
+    "jobs": [
+     {
+      "job": "News Analysts, Reporters, and Journalists",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Editors",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Writers and Authors",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Proofreaders and Copy Markers",
+      "level": 4,
+      "exposure": "High"
+     }
+    ]
+   },
+   {
+    "course": "Media & communication",
+    "jobs": [
+     {
+      "job": "Fundraisers",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Broadcast Announcers and Radio Disc Jockeys",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "News Analysts, Reporters, and Journalists",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Public Relations Specialists",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Editors",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Writers and Authors",
+      "level": 4,
+      "exposure": "High"
+     }
+    ]
+   },
+   {
+    "course": "Graphic design",
+    "jobs": [
+     {
+      "job": "Web and Digital Interface Designers",
+      "level": 4,
+      "exposure": "High"
+     },
+     {
+      "job": "Art Directors",
+      "level": 4,
+      "exposure": "Minimal"
+     },
+     {
+      "job": "Special Effects Artists and Animators",
+      "level": 4,
+      "exposure": "Moderate"
+     },
+     {
+      "job": "Graphic Designers",
+      "level": 4,
+      "exposure": "Moderate"
+     }
+    ]
+   },
+   {
+    "course": "Film & video",
+    "jobs": [
+     {
+      "job": "Producers and Directors",
+      "level": 4,
+      "exposure": "Minimal"
+     },
+     {
+      "job": "Film and Video Editors",
+      "level": 4,
+      "exposure": "Minimal"
+     }
+    ]
+   }
+  ]
+ }
+}
